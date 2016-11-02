@@ -60,11 +60,11 @@ Optionally, you can install a `virtualenv` (using the `python-virtualenv` packag
    ```
    python ovirt-desktop-client/ovirtclient.py
    ```
-## Installation troubleshooting
+# Installation troubleshooting
 
 Some environments seem to have their own peculiarities and installing SIP or PyQT5 might not go as smoothly as described above. Here are some known potholes.
 
-#### SIP: Permission denied on make install
+## SIP: Permission denied on make install
 
 This happens when you're working inside a *virtualenv*, probably with an unprivileged user and *make install* will still try to copy files inside `/usr/local/...` instead of your virtualenv. You'll see something like this:
 
@@ -90,7 +90,7 @@ To solve it, run `python configure.py` specifying the include dir (i.e., your vi
 
 Then, run `make` and `make install` again.
 
-#### PyQT5: Error: Make sure you have a working sip on your PATH or use the --sip argument to explicitly specify a working sip.
+## PyQT5: Error: Make sure you have a working sip on your PATH or use the --sip argument to explicitly specify a working sip.
 
 This error shows up when the `configure.py` file is unable to find a valid SIP include directory. To solve it, simply force it specifying the `--sip-incdir` option:
 
