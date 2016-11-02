@@ -60,7 +60,7 @@ Optionally, you can install a `virtualenv` (using the `python-virtualenv` packag
    ```
    python ovirt-desktop-client/ovirtclient.py
    ```
-### Installation troubleshooting
+## Installation troubleshooting
 
 Some environments seem to have their own peculiarities and installing SIP or PyQT5 might not go as smoothly as described above. Here are some known potholes.
 
