@@ -2,17 +2,19 @@
 
 As of version 2.0.0 of oVirt Desktop Client, the installation process is much simpler, because Python3 allows using native PyQt5-sip and PyQt libraries. In previous versions this had to be built manually.
 
-Below you'll find the installation steps. If you find a different problem please feel free to report it.
+Below you'll find the installation steps. You can also find a [Troubleshooting guide](https://github.com/nkovacne/ovirt-desktop-client/wiki/Install-process). If you find a different problem please feel free to report it.
 
 On Debian/Ubuntu environments, make sure to install these packages: 
 ```
-python python-dev python-virtualenv qt5-default libcurl4-openssl-dev libxml2 libxml2-dev libxslt1-dev libssl-dev virt-viewer
+python3 python3-dev python3-virtualenv qt5-default libcurl4-openssl-dev libxml2 libxml2-dev libxslt1-dev libssl-dev virt-viewer
 ```
 
 On RHEL environments, make sure to install these packages:
 ```
-python python-devel python-virtualenv python-pip gcc gcc-c++ qt5-qtbase qt5-qtbase-devel libcurl-devel libxml2 libxml2-devel libxslt-devel openssl-devel virt-viewer
+python36 python36-devel python36-virtualenv python36-pip gcc gcc-c++ qt5-qtbase qt5-qtbase-devel libcurl-devel libxml2 libxml2-devel libxslt-devel openssl-devel virt-viewer
 ```
+
+**Important for RHEL based environments**: Please note that in further steps, commands may vary in RHEL based environments. For example, it's likely your virtualenv command will be `virtualenv-3.6`, and your pip command will be `pip-3.6`. Please find the correct command in your case.
 
 Now just clone, install a virtualenv with Python3 as the Python executable and install the requirements for the project.
 
@@ -36,7 +38,6 @@ virtualenv -p python3 --always-copy venv
 cd ovirt-desktop-client
 git pull
 pip install -r requirements.txt
-   ```
-# Installation troubleshooting
+```
 
-None reported. Feel free to share any issues you might be running into.
+Check the `settings.conf.example` file just to check if you have all parameters up to date, and add those missing in your `settings.conf` file.
